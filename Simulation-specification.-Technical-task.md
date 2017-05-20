@@ -29,7 +29,7 @@ Seems pretty easy!
 
 ### Interface! I want to see user-friendly interface!
 
-And you'll have it! Just imagine you math workbook inside or just a couple matches from _<BattleShips>_. That's what we are going to create.
+And you'll have it! Just imagine your math workbook inside or just a couple matches from _'BattleShips'_. That's what we are going to create.
 Also declared a _'Start'_  button (to start simulation), _'Stop'_ and _'Clear'_ button (to delete everything you've drawn). 
 
 ### Basic Rules realization:
